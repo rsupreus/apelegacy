@@ -2,36 +2,18 @@
  * The services shown on the home page. Edit, add or remove entries here;
  * the page updates itself.
  *
- * picture: "full"     trailer filled with freight
- *          "partial"  trailer with some freight
- *          "long"     long route
- *          "local"    short route with several stops
- *          "repeat"   out-and-back route
+ * picture: "hotshot"  pickup with a flatbed trailer
+ *          "semi"     tractor-trailer
  */
 window.SERVICES = [
   {
-    name: "Full truckload",
-    text: "Your freight has the whole trailer and goes from pickup to delivery.",
-    picture: "full"
+    name: "Hot shots",
+    text: "A pickup and trailer for smaller or time-sensitive loads that don’t need a full-size truck.",
+    picture: "hotshot"
   },
   {
-    name: "Partial load",
-    text: "For shipments too big for a parcel carrier but too small to fill a trailer.",
-    picture: "partial"
-  },
-  {
-    name: "Long haul",
-    text: "Freight that crosses state lines and spends days on the highway.",
-    picture: "long"
-  },
-  {
-    name: "Regional and local",
-    text: "Shorter runs between nearby cities, warehouses and job sites.",
-    picture: "local"
-  },
-  {
-    name: "Dedicated runs",
-    text: "The same route on a regular schedule, for businesses that ship every week.",
-    picture: "repeat"
+    name: "Semis",
+    text: "A full-size tractor-trailer for larger, heavier freight.",
+    picture: "semi"
   }
 ];
