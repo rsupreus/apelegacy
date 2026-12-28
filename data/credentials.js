@@ -1,29 +1,15 @@
 /*
- * The entries on the credentials page. Put the real information between the
- * quotes after "value". An entry with an empty value shows "To be added".
- * Entries and groups can be added, renamed or removed.
+ * The documents on the credentials page.
  *
- * Example:  value: "Policy 12345, Example Insurance Co., expires 01/31/2030"
+ * To add one: put the file in the "documents" folder, then write its path
+ * between the quotes after "file". The card then gets a Download button.
+ * A card with an empty file shows "To be added".
+ *
+ * Example:  file: "documents/certificate-of-insurance.pdf"
  */
 window.CREDENTIALS = [
-  {
-    group: "Operating authority",
-    items: [
-      { name: "USDOT number", note: "Federal registration for commercial carriers", value: "" },
-      { name: "MC number", note: "Federal authority to haul freight for hire between states", value: "" }
-    ]
-  },
-  {
-    group: "Insurance",
-    items: [
-      { name: "Auto liability", note: "Insurer, coverage amount and expiration date", value: "" },
-      { name: "Cargo", note: "Insurer, coverage amount and expiration date", value: "" }
-    ]
-  },
-  {
-    group: "Business",
-    items: [
-      { name: "Business license", note: "State, license number and expiration date", value: "" }
-    ]
-  }
+  { name: "IRS Form W-9", file: "" },
+  { name: "USDOT Registration", file: "" },
+  { name: "MC Operating Authority", file: "" },
+  { name: "Certificate of Insurance", file: "" }
 ];

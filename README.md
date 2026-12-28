@@ -6,7 +6,7 @@ open `index.html` in a browser, or upload the whole folder to any web host.
 | To change | Edit |
 | --- | --- |
 | Services | `data/services.js` |
-| Licensing and insurance | `data/credentials.js` (empty values show "To be added") |
+| Licensing and insurance documents | Put files in `documents/`, then list them in `data/credentials.js` |
 | Contact details and page text | `index.html`, `credentials.html` |
 | Colours, fonts and layout | `css/styles.css` |
 | Quote form behaviour | `js/main.js` |
