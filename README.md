@@ -6,7 +6,8 @@ open `index.html` in a browser, or upload the whole folder to any web host.
 | To change | Edit |
 | --- | --- |
 | Services | `data/services.js` |
-| Contact details and page text | `index.html` |
+| Licensing and insurance | `data/credentials.js` (empty values show "To be added") |
+| Contact details and page text | `index.html`, `credentials.html` |
 | Colours, fonts and layout | `css/styles.css` |
 | Quote form behaviour | `js/main.js` |
 | Logo | `assets/logo.png` and `assets/logo.webp` (transparent, for dark backgrounds) |
