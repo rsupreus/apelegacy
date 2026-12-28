@@ -2,8 +2,8 @@
  * The documents on the credentials page.
  *
  * To add one: put the file in the "documents" folder, then write its path
- * between the quotes after "file". The card then gets a Download button.
- * A card with an empty file shows "To be added".
+ * between the quotes after "file". The Download button then works.
+ * With an empty file, the button is a placeholder that does nothing.
  *
  * Example:  file: "documents/certificate-of-insurance.pdf"
  */

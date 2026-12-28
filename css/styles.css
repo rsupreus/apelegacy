@@ -110,11 +110,11 @@ dd a { display: block; width: fit-content; padding-block: 5px; font-weight: 600;
 .credentials .page, .credentials .text { fill: none; stroke: var(--black); stroke-width: 4; stroke-linecap: round; stroke-linejoin: round; }
 .credentials .text { stroke: var(--red); }
 .credentials h2 { margin-bottom: 44px; font-size: clamp(24px, 3vw, 38px); }
-.credentials .button, .pending {
+.credentials .button {
   display: flex; align-items: center; justify-content: center; width: min(100%, 216px); min-height: 64px;
   margin: auto 0 -32px; border-radius: 6px;
 }
-.pending { border: 2px dashed #85858d; background: var(--white); color: #4b4b52; }
+.button:disabled { background: var(--red); border-color: var(--red); cursor: default; }
 .ask {
   display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 20px 32px;
   padding-block: clamp(32px, 4vw, 52px); background: var(--red); color: var(--white);

@@ -12,16 +12,17 @@
     card.innerHTML = `${icon}<h2></h2>`;
     card.querySelector("h2").textContent = name;
 
-    const button = document.createElement(file ? "a" : "span");
+    // Without a file, the button is only a placeholder and does nothing.
+    const button = document.createElement(file ? "a" : "button");
+    button.className = "button";
+    button.textContent = "Download";
+    button.setAttribute("aria-label", `Download ${name}`);
     if (file) {
-      button.className = "button";
       button.href = file;
       button.download = "";
-      button.textContent = "Download";
-      button.setAttribute("aria-label", `Download ${name}`);
     } else {
-      button.className = "pending";
-      button.textContent = "To be added";
+      button.type = "button";
+      button.disabled = true;
     }
     card.append(button);
     list.append(card);
