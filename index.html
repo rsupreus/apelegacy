@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ape Legacy Transport, LLC | Shipping &amp; freight</title>
+<meta name="description" content="Ape Legacy Transport, LLC is a shipping and freight company. Call the office at 907-947-7530 or request a quote.">
+<meta name="theme-color" content="#0a0a0b">
+<link rel="icon" href="assets/icon.png">
+<link rel="apple-touch-icon" href="assets/icon.png">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="top band">
+  <a class="brand" href="#home">
+    <img src="assets/icon.png" alt="" width="44" height="44">
+    <span>Ape Legacy Transport</span>
+  </a>
+  <nav aria-label="Main">
+    <a href="#services">Services</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main id="main">
+  <section id="home" class="hero band">
+    <div class="hero-text">
+      <h1>Shipping and freight by Ape Legacy Transport</h1>
+      <p>Tell us what you’re moving, where it is and where it needs to go. The office will take it from there.</p>
+      <div class="actions">
+        <a class="button" href="tel:+19079477530">Call 907-947-7530</a>
+        <a class="button outline" href="#quote">Request a quote</a>
+      </div>
+    </div>
+    <picture>
+      <source srcset="assets/logo.webp" type="image/webp">
+      <img src="assets/logo.png" width="910" height="760" fetchpriority="high"
+           alt="Ape Legacy Transport, LLC logo: a gorilla above a black semi truck, with an American flag behind">
+    </picture>
+  </section>
+  <div class="stripes" aria-hidden="true"></div>
+
+  <section id="services" class="services band">
+    <div class="section-head">
+      <h2>Services</h2>
+      <p>Not sure which one fits your load? Call the office and describe it.</p>
+    </div>
+    <!-- Filled in by js/main.js from data/services.js -->
+    <ul id="service-list"></ul>
+    <noscript><p>Call 907-947-7530 to ask about our freight services.</p></noscript>
+  </section>
+
+  <section id="contact" class="contact band">
+    <div class="card">
+      <h2>Contact the office</h2>
+      <p class="person"><strong>Beckie Alexander</strong>Office Manager</p>
+      <dl>
+        <dt>Office</dt><dd><a class="phone" href="tel:+19079477530">907-947-7530</a></dd>
+        <dt>Cell</dt><dd><a class="phone" href="tel:+17023369793">702-336-9793</a></dd>
+        <dt>Email</dt>
+        <dd>
+          <a href="mailto:office.apelegacytransport@gmail.com">office.apelegacytransport<wbr>@gmail.com</a>
+          <a href="mailto:apelegacytransport@gmail.com">apelegacytransport<wbr>@gmail.com</a>
+        </dd>
+      </dl>
+    </div>
+
+    <form id="quote" data-to="office.apelegacytransport@gmail.com">
+      <h2>Request a quote</h2>
+      <p class="wide">This writes an email to the office for you to review and send.</p>
+      <label>Your name<input id="q-name" name="Name" autocomplete="name" required></label>
+      <label>Phone<input id="q-phone" name="Phone" type="tel" autocomplete="tel" required></label>
+      <label>Pickup city and state<input id="q-from" name="Pickup" required></label>
+      <label>Delivery city and state<input id="q-to" name="Delivery" required></label>
+      <label>Pickup date<input id="q-date" name="Pickup date" type="date"></label>
+      <label>Approximate weight<input id="q-weight" name="Weight"></label>
+      <label class="wide">What are you shipping?<textarea id="q-freight" name="Freight" rows="3" required></textarea></label>
+      <button class="button dark wide" type="submit">Write the email</button>
+      <div id="q-result" class="wide" hidden>
+        <p role="status" id="q-status"></p>
+        <button class="button outline" type="button" id="q-copy">Copy the request</button>
+      </div>
+      <noscript><p class="wide">This form needs JavaScript. Please call or email the office instead.</p></noscript>
+    </form>
+  </section>
+</main>
+
+<footer class="band">
+  <span>© <span id="year">2026</span> Ape Legacy Transport, LLC</span>
+  <a href="#home">Back to top</a>
+</footer>
+
+<script src="data/services.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
